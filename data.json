@@ -1,0 +1,158 @@
+{
+  "gants": [
+    {
+      "id": 1,
+      "main": "indeterminé",
+      "ville": "Helsinki",
+      "date": "2024-11-30",
+      "image": "images/gant-001.jpg"
+    },
+    {
+      "id": 2,
+      "main": "indeterminé",
+      "ville": "Helsinki",
+      "date": "2024-12-01",
+      "image": "images/gant-002.jpg"
+    },
+    {
+      "id": 3,
+      "main": "gauche",
+      "ville": "Helsinki",
+      "date": "2024-12-04",
+      "image": "images/gant-003.jpg"
+    },
+    {
+      "id": 4,
+      "main": "droite",
+      "ville": "Helsinki",
+      "date": "2025-02-11",
+      "image": "images/gant-004.jpg"
+    },
+    {
+      "id": 5,
+      "main": "indeterminé",
+      "ville": "Helsinki",
+      "date": "2025-02-11",
+      "image": "images/gant-005.jpg"
+    },
+    {
+      "id": 6,
+      "main": "droite",
+      "ville": "Helsinki",
+      "date": "2025-02-15",
+      "image": "images/gant-006.jpg"
+    },
+    {
+      "id": 7,
+      "main": "indeterminé",
+      "ville": "Helsinki",
+      "date": "2025-02-17",
+      "image": "images/gant-007.jpg"
+    },
+    {
+      "id": 8,
+      "main": "indeterminé",
+      "ville": "Helsinki",
+      "date": "2025-02-22",
+      "image": "images/gant-008.jpg"
+    },
+    {
+      "id": 9,
+      "main": "indeterminé",
+      "ville": "Helsinki",
+      "date": "2025-03-01",
+      "image": "images/gant-009.jpg"
+    },
+    {
+      "id": 10,
+      "main": "gauche",
+      "ville": "Helsinki",
+      "date": "2025-03-02",
+      "image": "images/gant-010.jpg"
+    },
+    {
+      "id": 11,
+      "main": "indeterminé",
+      "ville": "Helsinki",
+      "date": "2025-03-02",
+      "image": "images/gant-011.jpg"
+    },
+    {
+      "id": 12,
+      "main": "indeterminé",
+      "ville": "Helsinki",
+      "date": "2025-03-03",
+      "image": "images/gant-012.jpg"
+    },
+    {
+      "id": 13,
+      "main": "gauche",
+      "ville": "Helsinki",
+      "date": "2025-03-03",
+      "image": "images/gant-013.jpg"
+    },
+    {
+      "id": 14,
+      "main": "indeterminé",
+      "ville": "Helsinki",
+      "date": "2025-04-05",
+      "image": "images/gant-014.jpg"
+    },
+    {
+      "id": 15,
+      "main": "gauche",
+      "ville": "Helsinki",
+      "date": "2025-04-06",
+      "image": "images/gant-015.jpg"
+    },
+    {
+      "id": 16,
+      "main": "indeterminé",
+      "ville": "Helsinki",
+      "date": "2025-04-06",
+      "image": "images/gant-016.jpg"
+    },
+    {
+      "id": 17,
+      "main": "gauche",
+      "ville": "Helsinki",
+      "date": "2025-04-26",
+      "image": "images/gant-017.jpg"
+    },
+    {
+      "id": 18,
+      "main": "droite",
+      "ville": "Helsinki",
+      "date": "2025-04-26",
+      "image": "images/gant-018.jpg"
+    },
+    {
+      "id": 19,
+      "main": "droite",
+      "ville": "Helsinki",
+      "date": "2025-12-25",
+      "image": "images/gant-019.jpg"
+    },
+    {
+      "id": 20,
+      "main": "indeterminé",
+      "ville": "Helsinki",
+      "date": "2026-04-02",
+      "image": "images/gant-020.jpg"
+    },
+    {
+      "id": 21,
+      "main": "indeterminé",
+      "ville": "Helsinki",
+      "date": "2026-04-04",
+      "image": "images/gant-021.jpg"
+    },
+    {
+      "id": 22,
+      "main": "indeterminé",
+      "ville": "Helsinki",
+      "date": "2026-04-30",
+      "image": "images/gant-022.jpg"
+    }
+  ]
+}
