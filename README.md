@@ -2,4 +2,4 @@
 
 Collection d'observations de gants ayant perdu leur moitié.
 
-🔗 [Voir le site](https://TON-NOM-UTILISATEUR.github.io/gants-perdus/)
+🔗 [Voir le site](https://annecava.github.io/lostglove/)
